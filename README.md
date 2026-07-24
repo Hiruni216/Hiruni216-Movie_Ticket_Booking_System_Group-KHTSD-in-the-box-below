@@ -37,7 +37,7 @@ Discounts (stack additively):
 .
 ├── main/
 │   └── main.c              # Entry point — menu loop
-├── booking.h / booking.c    # Core data types (Movie, Showtime, Seat) \\\\\\\& shared helpers
+├── booking.h / booking.c    # Core data types (Movie, Showtime, Seat) & shared helpers
 ├── pricing.h / pricing.c    # Ticket price calculation
 ├── view_showtime/           # View Showtimes feature
 ├── view_seat_map/           # View Seat Map feature
