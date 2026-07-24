@@ -39,12 +39,12 @@ Discounts (stack additively):
 │   └── main.c              # Entry point — menu loop
 ├── booking.h / booking.c    # Core data types (Movie, Showtime, Seat) \\\\\\\& shared helpers
 ├── pricing.h / pricing.c    # Ticket price calculation
-├── view\\\\\\\_showtime/           # View Showtimes feature
-├── view\\\\\\\_seat\\\\\\\_map/           # View Seat Map feature
-├── book\\\\\\\_seats/              # Book a Seat feature
-├── cancel\\\\\\\_booking/          # Cancel a Booking feature
-├── Search\\\\\\\_booking/          # Search Booking feature
-└── view\\\\\\\_revenue/            # View Revenue Report feature
+├── view_showtime/           # View Showtimes feature
+├── view_seat_map/           # View Seat Map feature
+├── book_seats/              # Book a Seat feature
+├── cancel_booking/          # Cancel a Booking feature
+├── Search_booking/          # Search Booking feature
+└── view_revenue/            # View Revenue Report feature
 ```
 
 The system currently seeds itself with 3 movies (Avatar, The Odyssey, Moana), each with 2 showtimes, 5 seat rows, and 10 seats per row. All data is held in memory and reset each time the program starts.
@@ -54,19 +54,19 @@ The system currently seeds itself with 3 movies (Avatar, The Odyssey, Moana), ea
 The project has no build system checked in yet; compile all sources together with any C compiler (e.g. GCC), pointing include paths at each module folder:
 
 ```bash
-gcc -I. -ISearch\\\\\\\_booking -Ibook\\\\\\\_seats -Icancel\\\\\\\_booking -Iview\\\\\\\_revenue -Iview\\\\\\\_seat\\\\\\\_map -Iview\\\\\\\_showtime \\\\\\\\
-    main/main.c booking.c pricing.c \\\\\\\\
-    Search\\\\\\\_booking/search\\\\\\\_booking.c book\\\\\\\_seats/book\\\\\\\_seats.c cancel\\\\\\\_booking/cancel\\\\\\\_booking.c \\\\\\\\
-    view\\\\\\\_revenue/view\\\\\\\_revenue.c view\\\\\\\_seat\\\\\\\_map/view\\\\\\\_seat\\\\\\\_map.c view\\\\\\\_showtime/view\\\\\\\_showtime.c \\\\\\\\
-    -o ticket\\\\\\\_booking
+gcc -I. -ISearch_booking -Ibook_seats -Icancel_booking -Iview_revenue -Iview_seat_map -Iview_showtime 
+    main/main.c booking.c pricing.c 
+    Search_booking/search_booking.c book_seats/book_seats.c cancel_booking/cancel_booking.c 
+    view_revenue/view_revenue.c view_seat_map/view_seat_map.c view_showtime/view_showtime.c 
+    -o ticket_booking
 ```
 
-> Note: `main.c` includes `search\\\\\\\_bookings.h`, while the header file is named `search\\\\\\\_booking.h` — rename or add an include path alias if your compiler/filesystem is case- or name-sensitive about this.
+> Note: `main.c` includes `search_bookings.h`, while the header file is named `search_booking.h` — rename or add an include path alias if your compiler/filesystem is case- or name-sensitive about this.
 
 ## Running
 
 ```bash
-./ticket\\\\\\\_booking
+./ticket_booking
 ```
 
 You'll see a menu:
